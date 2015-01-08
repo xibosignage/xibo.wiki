@@ -8,3 +8,5 @@ If you spot a bug, want a new feature or need some help then please raise an iss
 
 ### New Features
 When considering new features, we like to have a blueprint for it created in this Wiki. This should be used to fully understand what the feature is, the user story, technical details and as a base for user documentation.
+
+[[New Features]]
