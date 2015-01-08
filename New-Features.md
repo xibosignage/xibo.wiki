@@ -1,1 +1,1 @@
-# New Features
+All new features should be documented as a new page and linked here using the [Blueprint Template].
