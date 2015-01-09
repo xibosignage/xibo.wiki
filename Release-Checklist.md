@@ -11,5 +11,6 @@ Each new release should have followed this check list before final release:
 * Create CMS ZIP and Tarball
 * Build Xibo for Windows MSI
 * Publish Release Files (for download and Cloud)
+* Pull the Manual to xibo.org.uk/manual/
 * Blog Post on xibo.org.uk
 * Social Media Posts
