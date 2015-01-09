@@ -4,6 +4,7 @@ Each new release should have followed this check list before final release:
 * Increment XMDS Schema Version if appropriate (**cms**)
 * Increment Version Number in config file (**manual**)
 * Prepare the Release Notes (**manual**)
+* Increment Version Number in Xibo for Windows ApplicationSettings.cs (**dotnetclient**)
 * Merge all changes into Release Branch
 * Update all Milestone tagged bugs as "Fix Released"
 * Pull Translations
