@@ -1,0 +1,14 @@
+Each new release should have followed this check list before final release:
+
+* Increment DB Version in data.sql, *version_number*.sql and include.php (**cms**)
+* Increment XMDS Schema Version if appropriate (**cms**)
+* Increment Version Number in config file (**manual**)
+* Prepare the Release Notes (**manual**)
+* Merge all changes into Release Branch
+* Update all Milestone tagged bugs as "Fix Released"
+* Pull Translations
+* Create CMS ZIP and Tarball
+* Build Xibo for Windows MSI
+* Publish Release Files (for download and Cloud)
+* Blog Post on xibo.org.uk
+* Social Media Posts
