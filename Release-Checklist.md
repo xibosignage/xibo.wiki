@@ -7,8 +7,8 @@ Each new release should have followed this check list before final release:
 * Increment Version Number in Xibo for Windows ApplicationSettings.cs (**dotnetclient**)
 * Merge all changes into Release Branch
 * Update all Milestone tagged bugs as "Fix Released"
-* Pull Translations
-* Create CMS ZIP and Tarball
+* Pull Translations and upload to repository
+* Tag release in Xibo CMS Repository
 * Build Xibo for Windows MSI
 * Publish Release Files (for download and Cloud)
 * Pull the Manual to xibo.org.uk/manual/
