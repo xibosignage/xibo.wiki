@@ -4,9 +4,10 @@ Design and Implement a change to the Xibo CMS so that Users and User Groups can 
 ## Status
 The current status and the username of the:
 
+ - Status = Drafting
  - Reporter = @laercionit
  - Drafter = @dasgarner
- - Implementer = @dasganrer
+ - Implementer = @dasgarner
 
 # User Story
 Installations which provide access to multiple customers (many customers in one CMS) may want to grant user group / user quotas in order to control the amount of content uploaded by those customers.
