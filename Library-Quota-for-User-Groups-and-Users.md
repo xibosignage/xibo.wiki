@@ -15,12 +15,14 @@ Installations which provide access to multiple customers (many customers in one 
 # Implementation
 The quota should be set on the user or user group record and represented in KB. The **lowest** quota value should always prevail. For example consider:
 
-** Example 1 **
+**Example 1**
+
 User A, belongs to Group A and Group B. Group A has a quota of 10 MB, Group B has a quota of 20 MB. There is currently 8 MB of media in the library owned by User A. They are trying to upload a 10 MB file, should it be allowed?
 
 Answer: No
 
-** Example 2 **
+**Example 2**
+
 User A belongs to Group A. Group A has a quota of 20 MB, User A has a quota of 10 MB. There is currently 8 MB of media in the library owned by User A. The are trying to upload a 10 MB file, should it be allowed?
 
 Answer: No
