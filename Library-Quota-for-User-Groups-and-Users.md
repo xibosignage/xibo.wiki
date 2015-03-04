@@ -13,7 +13,7 @@ The current status and the username of the:
 Installations which provide access to multiple customers (many customers in one CMS) may want to grant user group / user quotas in order to control the amount of content uploaded by those customers.
 
 # Implementation
-The quota should be set on the user or user group record and represented in KB. The **lowest** quota value should always prevail. For example consider:
+The quota should be set on the user or user group record and represented in KB. The quota value on the most specific record should always prevail. This means that if a user has a quota that is higher than the quota for any groups they belong to, their own personal quota should be applied. For example consider:
 
 **Example 1**
 
@@ -23,9 +23,9 @@ Answer: No
 
 **Example 2**
 
-User A belongs to Group A. Group A has a quota of 20 MB, User A has a quota of 10 MB. There is currently 8 MB of media in the library owned by User A. The are trying to upload a 10 MB file, should it be allowed?
+User A belongs to Group A. Group A has a quota of 10 MB, User A has a quota of 20 MB. There is currently 8 MB of media in the library owned by User A. The are trying to upload a 10 MB file, should it be allowed?
 
-Answer: No
+Answer: Yes
 
 ## Effected Software
 ### Xibo CMS
